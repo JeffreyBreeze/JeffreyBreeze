@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hello there, I'm JeffreyBreeze 🔥
 
-<!--
-**JeffreyBreeze/JeffreyBreeze** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer. Keep calm and refactor.
 
-Here are some ideas to get you started:
+> Technical writer | JavaScript & React. Designing APIs. Never far from hiking. Speaks Romanian & Czech.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧪 Exploring CSS
+- 🔨 Building a browser extension
+- side projects
+- CSS
+- web performance
+- 🎯 Interested in side projects and CSS
+- ⚡ Into chess
+- 📍 Based in Raleigh United States
+- 💬 Ask me about open source
+- SQL
+- Ruby
+- Python
+- Kotlin
+- Swift & iOS
+- TypeScript & Node.js
+- Conversational Mandarin
+
+_Feel free to reach out if something here resonates._
